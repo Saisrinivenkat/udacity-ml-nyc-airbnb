@@ -5,22 +5,22 @@ entry_points:
   main:
     parameters:
       input_artifact:
-        description: ## ADD DESCRIPTION
+        description: Fully qualified W&B name of the raw input artifact, e.g. sample.csv:latest
         type: string
       output_artifact:
-        description: ## ADD DESCRIPTION
+        description: Name for the cleaned output artifact
         type: string
       output_type:
-        description: ## ADD DESCRIPTION
+        description: Type of the cleaned output artifact
         type: string
       output_description:
-        description: ## ADD DESCRIPTION
+        description: Description of the cleaned output artifact
         type: string
       min_price:
-        description: ## ADD DESCRIPTION
+        description: Lowest price (inclusive) to keep
         type: float
       max_price:
-        description: ## ADD DESCRIPTION
+        description: Highest price (inclusive) to keep
         type: float
 
     command: >-
